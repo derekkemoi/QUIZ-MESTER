@@ -1,4 +1,4 @@
-const ENV = "FACEBOOK"; // Change to "ADSENSE" or "FACEBOOK" as needed
+const ENV = "ADSENSE"; // Change to "ADSENSE" or "FACEBOOK" as needed
 
 let leaderboard =
   JSON.parse(localStorage.getItem("quizmaster_leaderboard")) || [];
