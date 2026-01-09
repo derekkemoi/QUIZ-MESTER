@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Quiz Mestar - Our mission to provide free, educational entertainment through engaging quiz games with fair gameplay and safe advertising.">
+  <meta name="keywords" content="about quiz master, our mission, quiz game platform, educational games">
+  <title>About Us | Quiz Mestar</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .about-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      background: var(--bg-card);
+      min-height: 100vh;
+    }
+    .about-header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid rgba(0, 217, 255, 0.2);
+    }
+    .about-title {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary) 0%, #00F5FF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+    }
+    .about-subtitle {
+      color: var(--text-secondary);
+      font-size: 1.25rem;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .about-section {
+      margin-bottom: 48px;
+    }
+    .about-section h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+    .about-section h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      margin-top: 24px;
+    }
+    .about-section p {
+      line-height: 1.8;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      font-size: 1.0625rem;
+    }
+    .about-section ul {
+      margin-left: 24px;
+      margin-bottom: 16px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+    .about-section li {
+      margin-bottom: 12px;
+    }
+    .highlight-box {
+      background: rgba(0, 217, 255, 0.1);
+      border-left: 4px solid var(--primary);
+      padding: 24px;
+      border-radius: 12px;
+      margin: 32px 0;
+    }
+    .highlight-box h3 {
+      color: var(--primary);
+      margin-bottom: 12px;
+      margin-top: 0;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin: 32px 0;
+    }
+    .stat-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .stat-card:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--primary);
+      transform: translateY(-4px);
+    }
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .stat-label {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      margin: 32px 0;
+    }
+    .value-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 24px;
+      transition: var(--transition);
+    }
+    .value-card:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--primary);
+    }
+    .value-icon {
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+    .value-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+    .value-description {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      font-size: 0.9375rem;
+    }
+    .back-home-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: var(--bg-dark);
+      padding: 12px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: var(--transition);
+      margin-top: 32px;
+    }
+    .back-home-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(0, 217, 255, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <div class="about-container">
+    <div class="about-header">
+      <h1 class="about-title">About Quiz Mestar</h1>
+      <p class="about-subtitle">Empowering minds through engaging, educational entertainment that's accessible to everyone, everywhere.</p>
+    </div>
+
+    <div class="about-section">
+      <h2>Our Mission</h2>
+      <p>Quiz Mestar was created with a simple yet powerful goal: to make learning fun, accessible, and engaging for everyone. We believe that knowledge should be celebrated, curiosity should be rewarded, and education should never feel like a chore.</p>
+
+      <p>In a world of endless scrolling and passive content consumption, we offer something different—an active, engaging way to test your knowledge, learn new facts, and challenge yourself across diverse topics. Whether you're a trivia enthusiast, a casual learner, or someone looking for a quick mental workout, Quiz Mestar welcomes you.</p>
+
+      <div class="highlight-box">
+        <h3>Our Core Belief</h3>
+        <p>Everyone deserves access to quality educational entertainment, regardless of their location or financial situation. That's why Quiz Mestar is completely free to play, with no hidden fees, subscriptions, or paywalls.</p>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h2>What We Offer</h2>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">30</div>
+          <div class="stat-label">Categories</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">300</div>
+          <div class="stat-label">Questions</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Free to Play</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Available</div>
+        </div>
+      </div>
+
+      <p>Quiz Mestar features carefully curated questions across 30 diverse categories, including:</p>
+      <ul>
+        <li><strong>General Knowledge</strong> - Test your broad understanding of the world</li>
+        <li><strong>Science & Technology</strong> - Explore the wonders of discovery and innovation</li>
+        <li><strong>History & Geography</strong> - Journey through time and across the globe</li>
+        <li><strong>Arts & Culture</strong> - Celebrate creativity in all its forms</li>
+        <li><strong>Sports & Entertainment</strong> - Dive into the world of competition and fun</li>
+        <li>And 25 more specialized categories to challenge every interest!</li>
+      </ul>
+    </div>
+
+    <div class="about-section">
+      <h2>Our Values</h2>
+
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">🎯</div>
+          <div class="value-title">Fair Play</div>
+          <div class="value-description">We're committed to honest, transparent gameplay. No tricks, no manipulation—just pure knowledge testing.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">🔒</div>
+          <div class="value-title">Privacy First</div>
+          <div class="value-description">Your privacy matters. We collect minimal data, never sell personal information, and are fully GDPR and COPPA compliant.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">🌍</div>
+          <div class="value-title">Global Access</div>
+          <div class="value-description">No matter where you are, Quiz Mestar is available. We serve users worldwide with content that celebrates diverse knowledge.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">💡</div>
+          <div class="value-title">Continuous Learning</div>
+          <div class="value-description">We're always adding new questions, categories, and features based on user feedback and emerging topics.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">⚡</div>
+          <div class="value-title">Fast & Responsive</div>
+          <div class="value-description">Optimized for speed on all devices—desktop, mobile, and tablet. Play anytime, anywhere.</div>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">🛡️</div>
+          <div class="value-title">Safe Advertising</div>
+          <div class="value-description">We partner only with reputable ad networks (Google AdSense, Facebook) that maintain strict safety and quality standards.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h2>How We're Different</h2>
+
+      <h3>No Account Required</h3>
+      <p>We respect your time and privacy. Start playing immediately without creating accounts, remembering passwords, or sharing personal information. Your scores are saved locally on your device.</p>
+
+      <h3>Educational Focus</h3>
+      <p>While entertainment is important, our primary goal is education. Every question is designed to teach something new or reinforce existing knowledge. Win or lose, you're always learning.</p>
+
+      <h3>Transparent Monetization</h3>
+      <p>We're honest about how we support our service. Quiz Mestar is ad-supported through partnerships with Google AdSense and Facebook Audience Network. We display ads clearly and never disguise them as game content.</p>
+
+      <h3>Community-Driven Improvement</h3>
+      <p>We listen to our users. Feature requests, bug reports, and content suggestions are taken seriously and often implemented. Quiz Mestar grows and improves because of player feedback.</p>
+
+      <h3>Mobile-First Design</h3>
+      <p>In today's mobile world, we prioritized smartphone and tablet experiences from day one. The same great experience on every device, big or small.</p>
+    </div>
+
+    <div class="about-section">
+      <h2>Our Commitment to You</h2>
+
+      <div class="highlight-box">
+        <p><strong>We Promise:</strong></p>
+        <ul style="margin-top: 12px;">
+          <li>To keep Quiz Mestar free and accessible</li>
+          <li>To respect your privacy and protect your data</li>
+          <li>To maintain fair, honest gameplay</li>
+          <li>To display only safe, appropriate advertisements</li>
+          <li>To continuously improve based on your feedback</li>
+          <li>To comply with all applicable laws and regulations</li>
+          <li>To respond to support inquiries promptly</li>
+          <li>To be transparent about our practices</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h2>Behind the Platform</h2>
+
+      <p>Quiz Mestar is proudly operated from Nairobi, Kenya, serving a global audience. We're a small team passionate about education, technology, and making the web a better place through quality content.</p>
+
+      <p>Our development philosophy centers on:</p>
+      <ul>
+        <li><strong>Simplicity</strong> - Clean design, intuitive navigation, no unnecessary complexity</li>
+        <li><strong>Performance</strong> - Fast loading, smooth animations, optimized code</li>
+        <li><strong>Accessibility</strong> - Usable by everyone, regardless of technical skill</li>
+        <li><strong>Reliability</strong> - Stable, bug-free experience you can count on</li>
+      </ul>
+    </div>
+
+    <div class="about-section">
+      <h2>Looking Forward</h2>
+
+      <p>Quiz Mestar is constantly evolving. Our roadmap includes:</p>
+      <ul>
+        <li>Regular addition of new categories and questions</li>
+        <li>Enhanced leaderboard features</li>
+        <li>Multiplayer and challenge modes</li>
+        <li>Expanded language support</li>
+        <li>Improved personalization options</li>
+        <li>Community-contributed content</li>
+      </ul>
+
+      <p>We're excited about the future and grateful for every player who joins us on this journey of learning and fun.</p>
+    </div>
+
+    <div class="about-section">
+      <h2>Partnerships & Compliance</h2>
+
+      <h3>Advertising Partners</h3>
+      <p>We work with industry-leading advertising platforms to support our free service:</p>
+      <ul>
+        <li><strong>Google AdSense</strong> - For web-based advertising with strict quality controls</li>
+        <li><strong>Facebook Audience Network</strong> - For Facebook Instant Games monetization</li>
+      </ul>
+      <p>These partnerships allow us to offer Quiz Mestar at no cost while maintaining quality and safety standards.</p>
+
+      <h3>Regulatory Compliance</h3>
+      <p>Quiz Mestar complies with:</p>
+      <ul>
+        <li><strong>GDPR</strong> (General Data Protection Regulation) - For European users</li>
+        <li><strong>COPPA</strong> (Children's Online Privacy Protection Act) - For children's safety</li>
+        <li><strong>Kenyan Data Protection Act</strong> - Local compliance</li>
+        <li><strong>Google AdSense Policies</strong> - Advertising guidelines</li>
+        <li><strong>Facebook Platform Policies</strong> - Instant Games requirements</li>
+      </ul>
+    </div>
+
+    <div class="about-section">
+      <h2>Get Involved</h2>
+
+      <p>Quiz Mestar belongs to its community. Here's how you can participate:</p>
+
+      <h3>Share Your Knowledge</h3>
+      <p>Have ideas for new categories or questions? We'd love to hear them! Send suggestions to <a href="mailto:support@quizmestar.com" style="color: var(--primary);">support@quizmestar.com</a>.</p>
+
+      <h3>Report Issues</h3>
+      <p>Found a bug or incorrect answer? Help us improve by reporting it. Your feedback makes Quiz Mestar better for everyone.</p>
+
+      <h3>Spread the Word</h3>
+      <p>Enjoy Quiz Mestar? Share it with friends, family, classmates, and colleagues. The more players we reach, the more we can invest in new content and features.</p>
+
+      <h3>Provide Feedback</h3>
+      <p>Tell us what you love and what could be better. We read every message and take your input seriously when planning updates.</p>
+    </div>
+
+    <div class="about-section">
+      <h2>Contact Us</h2>
+
+      <p>We're always happy to hear from our players. Reach out for any reason:</p>
+
+      <div class="highlight-box">
+        <p><strong>Quiz Mestar Team</strong></p>
+        <p><strong>General Inquiries:</strong> <a href="mailto:support@quizmestar.com" style="color: var(--primary);">support@quizmestar.com</a></p>
+        <p><strong>Privacy Questions:</strong> <a href="mailto:privacy@quizmestar.com" style="color: var(--primary);">privacy@quizmestar.com</a></p>
+        <p><strong>Legal Matters:</strong> <a href="mailto:legal@quizmestar.com" style="color: var(--primary);">legal@quizmestar.com</a></p>
+        <p><strong>Location:</strong> Nairobi, Kenya</p>
+        <p><strong>Response Time:</strong> 48-72 hours</p>
+      </div>
+
+      <p>Visit our <a href="contact.html" style="color: var(--primary);">Contact Page</a> for more ways to reach us.</p>
+    </div>
+
+    <div class="about-section">
+      <h2>Thank You</h2>
+
+      <p>To everyone who plays Quiz Mestar—thank you. Your curiosity, engagement, and support make this platform possible. Every question you answer, every category you explore, and every score you achieve reminds us why we do what we do.</p>
+
+      <p>Here's to learning, growing, and having fun together!</p>
+
+      <p style="text-align: center; margin-top: 32px; font-size: 1.125rem; color: var(--primary); font-weight: 600;">
+        - The Quiz Mestar Team
+      </p>
+    </div>
+
+    <div style="text-align: center; padding: 40px 0;">
+      <a href="index.html" class="back-home-btn">← Back to Game</a>
+    </div>
+  </div>
+</body>
+</html>

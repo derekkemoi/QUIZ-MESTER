@@ -1,0 +1,484 @@
+{
+  "categories": [
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "questions": [
+        {"question": "Which planet is known as the Red Planet?", "options": ["Earth", "Mars", "Jupiter", "Venus"], "answer": "Mars"},
+        {"question": "What is the capital of France?", "options": ["London", "Berlin", "Paris", "Madrid"], "answer": "Paris"},
+        {"question": "Who painted the Mona Lisa?", "options": ["Van Gogh", "Picasso", "Da Vinci", "Monet"], "answer": "Da Vinci"},
+        {"question": "What is the largest ocean on Earth?", "options": ["Atlantic", "Indian", "Arctic", "Pacific"], "answer": "Pacific"},
+        {"question": "How many continents are there?", "options": ["5", "6", "7", "8"], "answer": "7"},
+        {"question": "What is the smallest country in the world?", "options": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"], "answer": "Vatican City"},
+        {"question": "Which gas do plants absorb from the atmosphere?", "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"], "answer": "Carbon Dioxide"},
+        {"question": "What is the tallest mountain in the world?", "options": ["K2", "Everest", "Kilimanjaro", "Denali"], "answer": "Everest"},
+        {"question": "How many bones are in the human body?", "options": ["196", "206", "216", "186"], "answer": "206"},
+        {"question": "What is the capital of Japan?", "options": ["Seoul", "Beijing", "Tokyo", "Bangkok"], "answer": "Tokyo"}
+      ]
+    },
+    {
+      "id": "football",
+      "name": "Football",
+      "questions": [
+        {"question": "Who has won the most Ballon d'Or awards?", "options": ["Ronaldo", "Messi", "Mbappe", "Pele"], "answer": "Messi"},
+        {"question": "Which country won the 2018 FIFA World Cup?", "options": ["Germany", "France", "Brazil", "Argentina"], "answer": "France"},
+        {"question": "Who is the all-time top scorer in Champions League history?", "options": ["Messi", "Ronaldo", "Lewandowski", "Benzema"], "answer": "Ronaldo"},
+        {"question": "Which club has won the most Champions League titles?", "options": ["Barcelona", "Real Madrid", "Bayern Munich", "AC Milan"], "answer": "Real Madrid"},
+        {"question": "What is the maximum number of players on a football team?", "options": ["9", "10", "11", "12"], "answer": "11"},
+        {"question": "Who won the 2022 FIFA World Cup?", "options": ["France", "Argentina", "Brazil", "Germany"], "answer": "Argentina"},
+        {"question": "Which player has the most international goals?", "options": ["Messi", "Ronaldo", "Pele", "Mbappe"], "answer": "Ronaldo"},
+        {"question": "What color card does a referee show for a serious foul?", "options": ["Yellow", "Red", "Green", "Blue"], "answer": "Red"},
+        {"question": "How long is a standard football match?", "options": ["80 minutes", "90 minutes", "100 minutes", "120 minutes"], "answer": "90 minutes"},
+        {"question": "Which country has never won a World Cup but is famous for football?", "options": ["Netherlands", "Portugal", "Belgium", "Poland"], "answer": "Netherlands"}
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "questions": [
+        {"question": "What is the chemical symbol for gold?", "options": ["Go", "Gd", "Au", "Ag"], "answer": "Au"},
+        {"question": "What is the speed of light?", "options": ["300,000 km/s", "150,000 km/s", "450,000 km/s", "200,000 km/s"], "answer": "300,000 km/s"},
+        {"question": "What is the center of an atom called?", "options": ["Electron", "Proton", "Nucleus", "Neutron"], "answer": "Nucleus"},
+        {"question": "What is H2O commonly known as?", "options": ["Oxygen", "Hydrogen", "Water", "Air"], "answer": "Water"},
+        {"question": "How many planets are in our solar system?", "options": ["7", "8", "9", "10"], "answer": "8"},
+        {"question": "What is the powerhouse of the cell?", "options": ["Nucleus", "Ribosome", "Mitochondria", "Chloroplast"], "answer": "Mitochondria"},
+        {"question": "What force keeps us on the ground?", "options": ["Magnetism", "Gravity", "Friction", "Inertia"], "answer": "Gravity"},
+        {"question": "What is the boiling point of water?", "options": ["90°C", "100°C", "110°C", "120°C"], "answer": "100°C"},
+        {"question": "What gas do we breathe in to survive?", "options": ["Carbon Dioxide", "Nitrogen", "Oxygen", "Hydrogen"], "answer": "Oxygen"},
+        {"question": "What is the hardest natural substance on Earth?", "options": ["Gold", "Iron", "Diamond", "Platinum"], "answer": "Diamond"}
+      ]
+    },
+    {
+      "id": "history",
+      "name": "History",
+      "questions": [
+        {"question": "Who was the first President of the United States?", "options": ["Lincoln", "Washington", "Jefferson", "Adams"], "answer": "Washington"},
+        {"question": "In which year did World War II end?", "options": ["1943", "1944", "1945", "1946"], "answer": "1945"},
+        {"question": "Who discovered America?", "options": ["Magellan", "Columbus", "Vespucci", "Cortez"], "answer": "Columbus"},
+        {"question": "What ancient wonder is located in Egypt?", "options": ["Colossus", "Pyramids", "Lighthouse", "Temple"], "answer": "Pyramids"},
+        {"question": "Who was known as the Iron Lady?", "options": ["Queen Elizabeth", "Margaret Thatcher", "Indira Gandhi", "Golda Meir"], "answer": "Margaret Thatcher"},
+        {"question": "What year did the Titanic sink?", "options": ["1910", "1911", "1912", "1913"], "answer": "1912"},
+        {"question": "Who wrote the Declaration of Independence?", "options": ["Washington", "Franklin", "Jefferson", "Adams"], "answer": "Jefferson"},
+        {"question": "Which empire built Machu Picchu?", "options": ["Aztec", "Inca", "Maya", "Olmec"], "answer": "Inca"},
+        {"question": "What was the longest war in history?", "options": ["100 Years War", "30 Years War", "Hundred Years War", "Reconquista"], "answer": "Reconquista"},
+        {"question": "Who was the first man on the moon?", "options": ["Aldrin", "Armstrong", "Collins", "Shepard"], "answer": "Armstrong"}
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "Geography",
+      "questions": [
+        {"question": "What is the capital of Australia?", "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"], "answer": "Canberra"},
+        {"question": "Which river is the longest in the world?", "options": ["Amazon", "Nile", "Yangtze", "Mississippi"], "answer": "Nile"},
+        {"question": "What is the largest desert in the world?", "options": ["Sahara", "Arabian", "Gobi", "Antarctic"], "answer": "Antarctic"},
+        {"question": "Which country has the most islands?", "options": ["Philippines", "Indonesia", "Sweden", "Norway"], "answer": "Sweden"},
+        {"question": "What is the smallest continent?", "options": ["Europe", "Australia", "Antarctica", "South America"], "answer": "Australia"},
+        {"question": "Which ocean is Bermuda located in?", "options": ["Pacific", "Atlantic", "Indian", "Arctic"], "answer": "Atlantic"},
+        {"question": "What is the capital of Canada?", "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"], "answer": "Ottawa"},
+        {"question": "Mount Kilimanjaro is located in which country?", "options": ["Kenya", "Tanzania", "Uganda", "Ethiopia"], "answer": "Tanzania"},
+        {"question": "Which country is both in Europe and Asia?", "options": ["Russia", "Turkey", "Kazakhstan", "All of them"], "answer": "All of them"},
+        {"question": "What is the largest country by land area?", "options": ["Canada", "China", "USA", "Russia"], "answer": "Russia"}
+      ]
+    },
+    {
+      "id": "movies",
+      "name": "Movies",
+      "questions": [
+        {"question": "Who directed Jurassic Park?", "options": ["Lucas", "Spielberg", "Cameron", "Nolan"], "answer": "Spielberg"},
+        {"question": "What is the highest-grossing film of all time?", "options": ["Titanic", "Avatar", "Avengers", "Star Wars"], "answer": "Avatar"},
+        {"question": "Who played Iron Man in the MCU?", "options": ["Chris Evans", "Robert Downey Jr", "Chris Hemsworth", "Mark Ruffalo"], "answer": "Robert Downey Jr"},
+        {"question": "What year was the first Toy Story released?", "options": ["1993", "1995", "1997", "1999"], "answer": "1995"},
+        {"question": "Which movie won the Oscar for Best Picture in 2020?", "options": ["1917", "Joker", "Parasite", "Once Upon a Time"], "answer": "Parasite"},
+        {"question": "Who played Jack in Titanic?", "options": ["Brad Pitt", "Leonardo DiCaprio", "Johnny Depp", "Tom Cruise"], "answer": "Leonardo DiCaprio"},
+        {"question": "What is the name of Harry Potter's owl?", "options": ["Scabbers", "Hedwig", "Crookshanks", "Fawkes"], "answer": "Hedwig"},
+        {"question": "Which film features the character Forrest Gump?", "options": ["Cast Away", "Big", "Forrest Gump", "Sully"], "answer": "Forrest Gump"},
+        {"question": "Who directed The Dark Knight?", "options": ["Zack Snyder", "Christopher Nolan", "Tim Burton", "James Gunn"], "answer": "Christopher Nolan"},
+        {"question": "What is the name of the kingdom in Frozen?", "options": ["Arendelle", "Corona", "DunBroch", "Agrabah"], "answer": "Arendelle"}
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "questions": [
+        {"question": "Who is known as the King of Pop?", "options": ["Elvis", "Prince", "Michael Jackson", "Madonna"], "answer": "Michael Jackson"},
+        {"question": "Which band wrote 'Bohemian Rhapsody'?", "options": ["The Beatles", "Queen", "Led Zeppelin", "Pink Floyd"], "answer": "Queen"},
+        {"question": "What instrument has 88 keys?", "options": ["Guitar", "Piano", "Organ", "Accordion"], "answer": "Piano"},
+        {"question": "Who sang 'Rolling in the Deep'?", "options": ["Beyonce", "Adele", "Rihanna", "Taylor Swift"], "answer": "Adele"},
+        {"question": "What does BPM stand for in music?", "options": ["Beats Per Minute", "Bass Per Measure", "Band Per Music", "Beat Power Mode"], "answer": "Beats Per Minute"},
+        {"question": "Which artist has the most Grammy Awards?", "options": ["Beyonce", "Taylor Swift", "Kanye West", "Jay-Z"], "answer": "Beyonce"},
+        {"question": "What genre is Bob Marley known for?", "options": ["Jazz", "Reggae", "Blues", "Rock"], "answer": "Reggae"},
+        {"question": "Who is the lead singer of Coldplay?", "options": ["Bono", "Chris Martin", "Thom Yorke", "Brandon Flowers"], "answer": "Chris Martin"},
+        {"question": "Which band sang 'Stairway to Heaven'?", "options": ["The Beatles", "Led Zeppelin", "The Rolling Stones", "Pink Floyd"], "answer": "Led Zeppelin"},
+        {"question": "What year did Elvis Presley die?", "options": ["1975", "1976", "1977", "1978"], "answer": "1977"}
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "questions": [
+        {"question": "How many players are on a basketball team?", "options": ["4", "5", "6", "7"], "answer": "5"},
+        {"question": "What sport is associated with Wimbledon?", "options": ["Cricket", "Tennis", "Golf", "Rugby"], "answer": "Tennis"},
+        {"question": "How many rings are on the Olympic flag?", "options": ["4", "5", "6", "7"], "answer": "5"},
+        {"question": "Who has won the most Olympic gold medals?", "options": ["Usain Bolt", "Michael Phelps", "Carl Lewis", "Mark Spitz"], "answer": "Michael Phelps"},
+        {"question": "What is the diameter of a basketball hoop in inches?", "options": ["16", "18", "20", "22"], "answer": "18"},
+        {"question": "In which sport would you perform a slam dunk?", "options": ["Volleyball", "Basketball", "Tennis", "Badminton"], "answer": "Basketball"},
+        {"question": "How many holes are there in a full round of golf?", "options": ["9", "12", "18", "24"], "answer": "18"},
+        {"question": "What is the national sport of Canada?", "options": ["Ice Hockey", "Lacrosse", "Baseball", "Basketball"], "answer": "Lacrosse"},
+        {"question": "How many points is a touchdown worth in American football?", "options": ["5", "6", "7", "8"], "answer": "6"},
+        {"question": "Which country hosted the 2016 Summer Olympics?", "options": ["China", "UK", "Brazil", "Russia"], "answer": "Brazil"}
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "questions": [
+        {"question": "Who is the founder of Microsoft?", "options": ["Steve Jobs", "Bill Gates", "Mark Zuckerberg", "Elon Musk"], "answer": "Bill Gates"},
+        {"question": "What does CPU stand for?", "options": ["Central Processing Unit", "Computer Personal Unit", "Central Process Utility", "Core Processing Unit"], "answer": "Central Processing Unit"},
+        {"question": "What year was the first iPhone released?", "options": ["2005", "2006", "2007", "2008"], "answer": "2007"},
+        {"question": "What does HTML stand for?", "options": ["HyperText Markup Language", "HighTech Modern Language", "Home Tool Markup Language", "Hyperlinks Text Mode Language"], "answer": "HyperText Markup Language"},
+        {"question": "Who founded Tesla Motors?", "options": ["Elon Musk", "Jeff Bezos", "Larry Page", "Steve Jobs"], "answer": "Elon Musk"},
+        {"question": "What is the most popular search engine?", "options": ["Bing", "Yahoo", "Google", "DuckDuckGo"], "answer": "Google"},
+        {"question": "What does RAM stand for?", "options": ["Random Access Memory", "Read Access Memory", "Rapid Application Memory", "Random App Module"], "answer": "Random Access Memory"},
+        {"question": "Which company owns Instagram?", "options": ["Google", "Meta", "Twitter", "Amazon"], "answer": "Meta"},
+        {"question": "What programming language is known for web development?", "options": ["Python", "JavaScript", "C++", "Swift"], "answer": "JavaScript"},
+        {"question": "What year was Google founded?", "options": ["1996", "1998", "2000", "2002"], "answer": "1998"}
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food & Drink",
+      "questions": [
+        {"question": "What is the main ingredient in guacamole?", "options": ["Tomato", "Avocado", "Pepper", "Onion"], "answer": "Avocado"},
+        {"question": "What country is sushi from?", "options": ["China", "Korea", "Japan", "Thailand"], "answer": "Japan"},
+        {"question": "What type of pasta is shaped like a bow tie?", "options": ["Penne", "Farfalle", "Fusilli", "Rigatoni"], "answer": "Farfalle"},
+        {"question": "What is the most expensive spice in the world?", "options": ["Vanilla", "Cardamom", "Saffron", "Cinnamon"], "answer": "Saffron"},
+        {"question": "What fruit is known as the 'king of fruits'?", "options": ["Mango", "Durian", "Pineapple", "Papaya"], "answer": "Durian"},
+        {"question": "What is the main ingredient in hummus?", "options": ["Lentils", "Chickpeas", "Beans", "Peas"], "answer": "Chickpeas"},
+        {"question": "Which country invented pizza?", "options": ["France", "Italy", "Greece", "Spain"], "answer": "Italy"},
+        {"question": "What is the hottest chili pepper?", "options": ["Habanero", "Ghost Pepper", "Carolina Reaper", "Scotch Bonnet"], "answer": "Carolina Reaper"},
+        {"question": "What beverage is made from fermented grapes?", "options": ["Beer", "Wine", "Whiskey", "Vodka"], "answer": "Wine"},
+        {"question": "What is the most consumed beverage in the world after water?", "options": ["Coffee", "Tea", "Milk", "Soda"], "answer": "Tea"}
+      ]
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "questions": [
+        {"question": "What is the largest land animal?", "options": ["Rhino", "Hippo", "Elephant", "Giraffe"], "answer": "Elephant"},
+        {"question": "How many legs does a spider have?", "options": ["6", "8", "10", "12"], "answer": "8"},
+        {"question": "What is the fastest land animal?", "options": ["Lion", "Cheetah", "Leopard", "Tiger"], "answer": "Cheetah"},
+        {"question": "Which animal is known as the 'Ship of the Desert'?", "options": ["Horse", "Elephant", "Camel", "Donkey"], "answer": "Camel"},
+        {"question": "What do you call a baby kangaroo?", "options": ["Cub", "Pup", "Joey", "Kit"], "answer": "Joey"},
+        {"question": "Which bird cannot fly?", "options": ["Eagle", "Penguin", "Hawk", "Owl"], "answer": "Penguin"},
+        {"question": "What is the largest species of shark?", "options": ["Great White", "Tiger Shark", "Whale Shark", "Hammerhead"], "answer": "Whale Shark"},
+        {"question": "How many hearts does an octopus have?", "options": ["1", "2", "3", "4"], "answer": "3"},
+        {"question": "What animal is known for its black and white stripes?", "options": ["Panda", "Zebra", "Skunk", "All of them"], "answer": "All of them"},
+        {"question": "Which mammal can truly fly?", "options": ["Flying Squirrel", "Bat", "Sugar Glider", "Lemur"], "answer": "Bat"}
+      ]
+    },
+    {
+      "id": "literature",
+      "name": "Literature",
+      "questions": [
+        {"question": "Who wrote 'Romeo and Juliet'?", "options": ["Dickens", "Shakespeare", "Austen", "Hemingway"], "answer": "Shakespeare"},
+        {"question": "What is the first book of the Harry Potter series?", "options": ["Chamber of Secrets", "Philosopher's Stone", "Prisoner of Azkaban", "Goblet of Fire"], "answer": "Philosopher's Stone"},
+        {"question": "Who wrote '1984'?", "options": ["Orwell", "Huxley", "Bradbury", "Vonnegut"], "answer": "Orwell"},
+        {"question": "What is the longest novel ever written?", "options": ["War and Peace", "In Search of Lost Time", "Atlas Shrugged", "Clarissa"], "answer": "In Search of Lost Time"},
+        {"question": "Who wrote 'Pride and Prejudice'?", "options": ["Charlotte Bronte", "Jane Austen", "Emily Bronte", "George Eliot"], "answer": "Jane Austen"},
+        {"question": "What is Sherlock Holmes' address?", "options": ["221A Baker Street", "221B Baker Street", "222A Baker Street", "222B Baker Street"], "answer": "221B Baker Street"},
+        {"question": "Who wrote 'The Great Gatsby'?", "options": ["Hemingway", "Fitzgerald", "Steinbeck", "Faulkner"], "answer": "Fitzgerald"},
+        {"question": "In which book would you find the character Atticus Finch?", "options": ["Of Mice and Men", "The Catcher in the Rye", "To Kill a Mockingbird", "Lord of the Flies"], "answer": "To Kill a Mockingbird"},
+        {"question": "Who wrote 'Moby Dick'?", "options": ["Hawthorne", "Melville", "Poe", "Twain"], "answer": "Melville"},
+        {"question": "What is the name of the hobbit in 'The Lord of the Rings'?", "options": ["Bilbo", "Frodo", "Sam", "Merry"], "answer": "Frodo"}
+      ]
+    },
+    {
+      "id": "art",
+      "name": "Art",
+      "questions": [
+        {"question": "Who painted 'The Starry Night'?", "options": ["Monet", "Van Gogh", "Picasso", "Dali"], "answer": "Van Gogh"},
+        {"question": "What art movement is Salvador Dali associated with?", "options": ["Cubism", "Surrealism", "Impressionism", "Expressionism"], "answer": "Surrealism"},
+        {"question": "Who sculpted 'David'?", "options": ["Donatello", "Michelangelo", "Rodin", "Bernini"], "answer": "Michelangelo"},
+        {"question": "What is the art of beautiful handwriting called?", "options": ["Typography", "Calligraphy", "Lithography", "Photography"], "answer": "Calligraphy"},
+        {"question": "Which artist is famous for cutting off his own ear?", "options": ["Monet", "Van Gogh", "Gauguin", "Cezanne"], "answer": "Van Gogh"},
+        {"question": "What museum is the Mona Lisa displayed in?", "options": ["Uffizi", "Louvre", "Prado", "Met"], "answer": "Louvre"},
+        {"question": "Who painted the ceiling of the Sistine Chapel?", "options": ["Leonardo", "Raphael", "Michelangelo", "Donatello"], "answer": "Michelangelo"},
+        {"question": "What style of art uses geometric shapes?", "options": ["Realism", "Cubism", "Baroque", "Gothic"], "answer": "Cubism"},
+        {"question": "Who painted 'The Persistence of Memory'?", "options": ["Picasso", "Dali", "Miro", "Magritte"], "answer": "Dali"},
+        {"question": "What color is created by mixing red and blue?", "options": ["Green", "Orange", "Purple", "Brown"], "answer": "Purple"}
+      ]
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "questions": [
+        {"question": "What is the closest planet to the Sun?", "options": ["Venus", "Mars", "Mercury", "Earth"], "answer": "Mercury"},
+        {"question": "How many moons does Mars have?", "options": ["0", "1", "2", "3"], "answer": "2"},
+        {"question": "What is the largest planet in our solar system?", "options": ["Saturn", "Jupiter", "Neptune", "Uranus"], "answer": "Jupiter"},
+        {"question": "What galaxy is Earth located in?", "options": ["Andromeda", "Milky Way", "Triangulum", "Whirlpool"], "answer": "Milky Way"},
+        {"question": "How long does it take Earth to orbit the Sun?", "options": ["365 days", "360 days", "370 days", "400 days"], "answer": "365 days"},
+        {"question": "What is the name of NASA's most famous space telescope?", "options": ["Kepler", "Hubble", "Spitzer", "Chandra"], "answer": "Hubble"},
+        {"question": "Which planet is known for its rings?", "options": ["Jupiter", "Neptune", "Saturn", "Uranus"], "answer": "Saturn"},
+        {"question": "What is the hottest planet in our solar system?", "options": ["Mercury", "Venus", "Mars", "Jupiter"], "answer": "Venus"},
+        {"question": "How many planets in our solar system have rings?", "options": ["1", "2", "3", "4"], "answer": "4"},
+        {"question": "What is a light year?", "options": ["A year of light", "Distance light travels in a year", "Time for light to reach Earth", "Age of a star"], "answer": "Distance light travels in a year"}
+      ]
+    },
+    {
+      "id": "mythology",
+      "name": "Mythology",
+      "questions": [
+        {"question": "Who is the king of the Greek gods?", "options": ["Poseidon", "Hades", "Zeus", "Apollo"], "answer": "Zeus"},
+        {"question": "What is Thor's hammer called?", "options": ["Gungnir", "Mjolnir", "Gram", "Tyrfing"], "answer": "Mjolnir"},
+        {"question": "Who is the Egyptian god of the dead?", "options": ["Ra", "Anubis", "Osiris", "Horus"], "answer": "Anubis"},
+        {"question": "What creature has the head of a lion, body of a goat, and tail of a serpent?", "options": ["Griffin", "Chimera", "Manticore", "Sphinx"], "answer": "Chimera"},
+        {"question": "Who is the Roman goddess of love?", "options": ["Athena", "Venus", "Diana", "Juno"], "answer": "Venus"},
+        {"question": "What is the home of the Norse gods called?", "options": ["Valhalla", "Asgard", "Midgard", "Helheim"], "answer": "Asgard"},
+        {"question": "Who flew too close to the sun in Greek mythology?", "options": ["Icarus", "Daedalus", "Perseus", "Theseus"], "answer": "Icarus"},
+        {"question": "What is the name of the three-headed dog guarding the underworld?", "options": ["Orthrus", "Cerberus", "Hydra", "Chimera"], "answer": "Cerberus"},
+        {"question": "Who is the Greek goddess of wisdom?", "options": ["Hera", "Artemis", "Athena", "Aphrodite"], "answer": "Athena"},
+        {"question": "What creature is half-man, half-horse?", "options": ["Minotaur", "Satyr", "Centaur", "Faun"], "answer": "Centaur"}
+      ]
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "questions": [
+        {"question": "What is the value of Pi (rounded)?", "options": ["3.12", "3.14", "3.16", "3.18"], "answer": "3.14"},
+        {"question": "What is 12 x 12?", "options": ["124", "134", "144", "154"], "answer": "144"},
+        {"question": "What is the square root of 64?", "options": ["6", "7", "8", "9"], "answer": "8"},
+        {"question": "What is 15% of 200?", "options": ["20", "25", "30", "35"], "answer": "30"},
+        {"question": "How many sides does a hexagon have?", "options": ["5", "6", "7", "8"], "answer": "6"},
+        {"question": "What is the next prime number after 7?", "options": ["9", "10", "11", "13"], "answer": "11"},
+        {"question": "What is 3 to the power of 4?", "options": ["64", "81", "100", "121"], "answer": "81"},
+        {"question": "What is the sum of angles in a triangle?", "options": ["90°", "180°", "270°", "360°"], "answer": "180°"},
+        {"question": "What is half of 88?", "options": ["42", "43", "44", "45"], "answer": "44"},
+        {"question": "What is 9 x 7?", "options": ["54", "56", "63", "72"], "answer": "63"}
+      ]
+    },
+    {
+      "id": "video-games",
+      "name": "Video Games",
+      "questions": [
+        {"question": "What year was Minecraft released?", "options": ["2009", "2010", "2011", "2012"], "answer": "2011"},
+        {"question": "Who is the main character in The Legend of Zelda?", "options": ["Zelda", "Link", "Ganon", "Epona"], "answer": "Link"},
+        {"question": "What is the best-selling video game of all time?", "options": ["GTA V", "Tetris", "Minecraft", "Wii Sports"], "answer": "Minecraft"},
+        {"question": "What company created Fortnite?", "options": ["Activision", "Epic Games", "Blizzard", "Riot Games"], "answer": "Epic Games"},
+        {"question": "What is Mario's profession?", "options": ["Chef", "Plumber", "Carpenter", "Doctor"], "answer": "Plumber"},
+        {"question": "What is the name of the main character in Halo?", "options": ["Spartan", "Master Chief", "Cortana", "Noble Six"], "answer": "Master Chief"},
+        {"question": "Which game features the character Kratos?", "options": ["Assassin's Creed", "Devil May Cry", "God of War", "Dark Souls"], "answer": "God of War"},
+        {"question": "What game series features Vault Dwellers?", "options": ["Metro", "Fallout", "Borderlands", "Bioshock"], "answer": "Fallout"},
+        {"question": "What is the currency in Roblox called?", "options": ["Coins", "Gems", "Robux", "Credits"], "answer": "Robux"},
+        {"question": "Which company makes the PlayStation?", "options": ["Microsoft", "Nintendo", "Sony", "Sega"], "answer": "Sony"}
+      ]
+    },
+    {
+      "id": "cars",
+      "name": "Cars & Automobiles",
+      "questions": [
+        {"question": "What does BMW stand for?", "options": ["Bavarian Motor Works", "Berlin Motor Works", "British Motor Works", "Baltic Motor Works"], "answer": "Bavarian Motor Works"},
+        {"question": "Which car brand has a prancing horse logo?", "options": ["Lamborghini", "Ferrari", "Porsche", "Maserati"], "answer": "Ferrari"},
+        {"question": "What is the fastest production car in the world?", "options": ["Bugatti Chiron", "Koenigsegg Jesko", "SSC Tuatara", "Hennessey Venom"], "answer": "SSC Tuatara"},
+        {"question": "Which country is Toyota from?", "options": ["China", "Korea", "Japan", "Germany"], "answer": "Japan"},
+        {"question": "What does SUV stand for?", "options": ["Super Utility Vehicle", "Sport Utility Vehicle", "Special Utility Vehicle", "Standard Utility Vehicle"], "answer": "Sport Utility Vehicle"},
+        {"question": "Which car company makes the Mustang?", "options": ["Chevrolet", "Dodge", "Ford", "GMC"], "answer": "Ford"},
+        {"question": "What does ABS stand for in cars?", "options": ["Anti-Break System", "Anti-Lock Braking System", "Automatic Brake System", "Advanced Brake System"], "answer": "Anti-Lock Braking System"},
+        {"question": "Which car brand has four interlocking rings as its logo?", "options": ["Audi", "Acura", "Alfa Romeo", "Aston Martin"], "answer": "Audi"},
+        {"question": "What is the most popular car color in the world?", "options": ["Black", "White", "Silver", "Blue"], "answer": "White"},
+        {"question": "Which company makes the model 'Civic'?", "options": ["Toyota", "Honda", "Nissan", "Mazda"], "answer": "Honda"}
+      ]
+    },
+    {
+      "id": "world-capitals",
+      "name": "World Capitals",
+      "questions": [
+        {"question": "What is the capital of Italy?", "options": ["Milan", "Venice", "Rome", "Florence"], "answer": "Rome"},
+        {"question": "What is the capital of Spain?", "options": ["Barcelona", "Madrid", "Seville", "Valencia"], "answer": "Madrid"},
+        {"question": "What is the capital of Egypt?", "options": ["Alexandria", "Cairo", "Giza", "Luxor"], "answer": "Cairo"},
+        {"question": "What is the capital of Brazil?", "options": ["Rio de Janeiro", "Sao Paulo", "Brasilia", "Salvador"], "answer": "Brasilia"},
+        {"question": "What is the capital of Thailand?", "options": ["Phuket", "Pattaya", "Bangkok", "Chiang Mai"], "answer": "Bangkok"},
+        {"question": "What is the capital of South Korea?", "options": ["Busan", "Seoul", "Incheon", "Daegu"], "answer": "Seoul"},
+        {"question": "What is the capital of Norway?", "options": ["Bergen", "Oslo", "Stavanger", "Trondheim"], "answer": "Oslo"},
+        {"question": "What is the capital of Argentina?", "options": ["Cordoba", "Rosario", "Buenos Aires", "Mendoza"], "answer": "Buenos Aires"},
+        {"question": "What is the capital of Turkey?", "options": ["Istanbul", "Ankara", "Izmir", "Antalya"], "answer": "Ankara"},
+        {"question": "What is the capital of New Zealand?", "options": ["Auckland", "Wellington", "Christchurch", "Hamilton"], "answer": "Wellington"}
+      ]
+    },
+    {
+      "id": "marvel",
+      "name": "Marvel Universe",
+      "questions": [
+        {"question": "What is Thor's home planet called?", "options": ["Asgard", "Midgard", "Jotunheim", "Vanaheim"], "answer": "Asgard"},
+        {"question": "What is Captain America's real name?", "options": ["Steve Rogers", "Tony Stark", "Bruce Banner", "Peter Parker"], "answer": "Steve Rogers"},
+        {"question": "What is Black Widow's real name?", "options": ["Natasha Romanoff", "Wanda Maximoff", "Carol Danvers", "Maria Hill"], "answer": "Natasha Romanoff"},
+        {"question": "How many Infinity Stones are there?", "options": ["4", "5", "6", "7"], "answer": "6"},
+        {"question": "What is the name of Tony Stark's AI assistant?", "options": ["Alfred", "Jarvis", "Friday", "Vision"], "answer": "Jarvis"},
+        {"question": "Who is the villain in the first Avengers movie?", "options": ["Thanos", "Ultron", "Loki", "Ronan"], "answer": "Loki"},
+        {"question": "What metal is Captain America's shield made of?", "options": ["Titanium", "Adamantium", "Vibranium", "Steel"], "answer": "Vibranium"},
+        {"question": "Who can lift Thor's hammer besides Thor?", "options": ["Iron Man", "Hulk", "Captain America", "Black Widow"], "answer": "Captain America"},
+        {"question": "What is Spider-Man's real name?", "options": ["Miles Morales", "Ben Reilly", "Peter Parker", "Otto Octavius"], "answer": "Peter Parker"},
+        {"question": "What year was the first Iron Man movie released?", "options": ["2006", "2007", "2008", "2009"], "answer": "2008"}
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "questions": [
+        {"question": "Who is the founder of Amazon?", "options": ["Bill Gates", "Jeff Bezos", "Elon Musk", "Mark Zuckerberg"], "answer": "Jeff Bezos"},
+        {"question": "What does CEO stand for?", "options": ["Chief Executive Officer", "Central Executive Officer", "Corporate Executive Officer", "Chief Execution Officer"], "answer": "Chief Executive Officer"},
+        {"question": "Which company owns YouTube?", "options": ["Microsoft", "Google", "Amazon", "Meta"], "answer": "Google"},
+        {"question": "What is the largest company by market cap?", "options": ["Apple", "Microsoft", "Amazon", "Google"], "answer": "Apple"},
+        {"question": "What does IPO stand for?", "options": ["Initial Public Offering", "Internal Public Offering", "International Public Offering", "Invested Public Offering"], "answer": "Initial Public Offering"},
+        {"question": "Who is the CEO of Tesla?", "options": ["Jeff Bezos", "Bill Gates", "Elon Musk", "Tim Cook"], "answer": "Elon Musk"},
+        {"question": "What is the currency of the European Union?", "options": ["Pound", "Dollar", "Euro", "Franc"], "answer": "Euro"},
+        {"question": "What does B2B stand for?", "options": ["Business to Business", "Brand to Business", "Buyer to Business", "Back to Business"], "answer": "Business to Business"},
+        {"question": "Which company created Windows?", "options": ["Apple", "Google", "Microsoft", "IBM"], "answer": "Microsoft"},
+        {"question": "What is the stock market index of the USA?", "options": ["FTSE", "DAX", "Dow Jones", "Nikkei"], "answer": "Dow Jones"}
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "questions": [
+        {"question": "What does LBD stand for in fashion?", "options": ["Long Black Dress", "Little Black Dress", "Large Black Dress", "Luxury Black Dress"], "answer": "Little Black Dress"},
+        {"question": "Which brand has a crocodile logo?", "options": ["Lacoste", "Ralph Lauren", "Tommy Hilfiger", "Burberry"], "answer": "Lacoste"},
+        {"question": "What city is known as the fashion capital of the world?", "options": ["New York", "London", "Paris", "Milan"], "answer": "Paris"},
+        {"question": "Who founded the fashion brand Chanel?", "options": ["Coco Chanel", "Karl Lagerfeld", "Yves Saint Laurent", "Christian Dior"], "answer": "Coco Chanel"},
+        {"question": "What are jeans traditionally made from?", "options": ["Cotton", "Denim", "Linen", "Silk"], "answer": "Denim"},
+        {"question": "Which brand is famous for its red-soled shoes?", "options": ["Prada", "Gucci", "Christian Louboutin", "Jimmy Choo"], "answer": "Christian Louboutin"},
+        {"question": "What is the term for a sleeveless jacket?", "options": ["Blazer", "Vest", "Cardigan", "Poncho"], "answer": "Vest"},
+        {"question": "Which magazine is known as the 'fashion bible'?", "options": ["Elle", "Vogue", "Harper's Bazaar", "Cosmopolitan"], "answer": "Vogue"},
+        {"question": "What pattern consists of intersecting lines?", "options": ["Polka dot", "Stripes", "Plaid", "Paisley"], "answer": "Plaid"},
+        {"question": "Which luxury brand is known for its monogram pattern?", "options": ["Hermes", "Louis Vuitton", "Gucci", "Prada"], "answer": "Louis Vuitton"}
+      ]
+    },
+    {
+      "id": "tv-shows",
+      "name": "TV Shows",
+      "questions": [
+        {"question": "What is the longest-running animated TV show?", "options": ["South Park", "Family Guy", "The Simpsons", "Futurama"], "answer": "The Simpsons"},
+        {"question": "What year did Friends first air?", "options": ["1992", "1994", "1996", "1998"], "answer": "1994"},
+        {"question": "In Breaking Bad, what is Walter White's nickname?", "options": ["The Cook", "Heisenberg", "Mr. White", "The Chemist"], "answer": "Heisenberg"},
+        {"question": "What is the name of the coffee shop in Friends?", "options": ["Central Perk", "Coffee Bean", "Starbucks", "Java Joe's"], "answer": "Central Perk"},
+        {"question": "What is the name of the fictional continent in Game of Thrones?", "options": ["Essos", "Westeros", "Sothoryos", "Ulthos"], "answer": "Westeros"},
+        {"question": "Who plays Sheldon Cooper in The Big Bang Theory?", "options": ["Johnny Galecki", "Jim Parsons", "Simon Helberg", "Kunal Nayyar"], "answer": "Jim Parsons"},
+        {"question": "What Netflix series features Eleven?", "options": ["Dark", "Stranger Things", "The Umbrella Academy", "The OA"], "answer": "Stranger Things"},
+        {"question": "What is the name of the bar in How I Met Your Mother?", "options": ["MacLaren's", "McGee's", "Murphy's", "O'Malley's"], "answer": "MacLaren's"},
+        {"question": "In The Office, what is the name of the paper company?", "options": ["Dunder Paper", "Dunder Mifflin", "Staples", "Office Depot"], "answer": "Dunder Mifflin"},
+        {"question": "What show features a chemistry teacher turned drug lord?", "options": ["Narcos", "Ozark", "Breaking Bad", "Weeds"], "answer": "Breaking Bad"}
+      ]
+    },
+    {
+      "id": "language",
+      "name": "Languages",
+      "questions": [
+        {"question": "What is the most spoken language in the world?", "options": ["Spanish", "English", "Mandarin", "Hindi"], "answer": "Mandarin"},
+        {"question": "How many letters are in the English alphabet?", "options": ["24", "25", "26", "27"], "answer": "26"},
+        {"question": "What language is spoken in Brazil?", "options": ["Spanish", "Portuguese", "French", "Italian"], "answer": "Portuguese"},
+        {"question": "What is 'hello' in Spanish?", "options": ["Bonjour", "Hola", "Ciao", "Hallo"], "answer": "Hola"},
+        {"question": "Which language has the most native speakers in Europe?", "options": ["English", "French", "German", "Russian"], "answer": "Russian"},
+        {"question": "What is the official language of Egypt?", "options": ["French", "Arabic", "English", "Turkish"], "answer": "Arabic"},
+        {"question": "How do you say 'thank you' in Japanese?", "options": ["Arigato", "Sayonara", "Konnichiwa", "Ohayo"], "answer": "Arigato"},
+        {"question": "What is the official language of Switzerland?", "options": ["German only", "French only", "Multiple", "Italian only"], "answer": "Multiple"},
+        {"question": "Which language uses Cyrillic script?", "options": ["Greek", "Russian", "Arabic", "Hindi"], "answer": "Russian"},
+        {"question": "What is 'goodbye' in French?", "options": ["Bonjour", "Merci", "Au revoir", "S'il vous plait"], "answer": "Au revoir"}
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "questions": [
+        {"question": "What is the largest rainforest in the world?", "options": ["Congo", "Amazon", "Daintree", "Tongass"], "answer": "Amazon"},
+        {"question": "What type of tree do acorns come from?", "options": ["Pine", "Maple", "Oak", "Birch"], "answer": "Oak"},
+        {"question": "How many colors are in a rainbow?", "options": ["5", "6", "7", "8"], "answer": "7"},
+        {"question": "What is the tallest type of grass?", "options": ["Wheat", "Bamboo", "Corn", "Reed"], "answer": "Bamboo"},
+        {"question": "What flower is associated with the Netherlands?", "options": ["Rose", "Tulip", "Daisy", "Sunflower"], "answer": "Tulip"},
+        {"question": "What is the fastest bird in the world?", "options": ["Eagle", "Falcon", "Hawk", "Swift"], "answer": "Falcon"},
+        {"question": "How long can a tortoise live?", "options": ["50 years", "100 years", "150 years", "200 years"], "answer": "150 years"},
+        {"question": "What natural disaster is measured by the Richter scale?", "options": ["Tornado", "Earthquake", "Hurricane", "Tsunami"], "answer": "Earthquake"},
+        {"question": "What is the largest species of bear?", "options": ["Grizzly", "Black Bear", "Polar Bear", "Kodiak"], "answer": "Polar Bear"},
+        {"question": "How many chambers does a human heart have?", "options": ["2", "3", "4", "5"], "answer": "4"}
+      ]
+    },
+    {
+      "id": "celebrities",
+      "name": "Celebrities",
+      "questions": [
+        {"question": "Who is known as 'The Rock'?", "options": ["John Cena", "Dwayne Johnson", "Vin Diesel", "Jason Statham"], "answer": "Dwayne Johnson"},
+        {"question": "What is Rihanna's real name?", "options": ["Robyn Fenty", "Robin Fenty", "Roberta Fenty", "Rihanna Fenty"], "answer": "Robyn Fenty"},
+        {"question": "Which actress played Hermione in Harry Potter?", "options": ["Emma Stone", "Emma Watson", "Emma Roberts", "Emily Blunt"], "answer": "Emma Watson"},
+        {"question": "Who is married to Beyonce?", "options": ["Kanye West", "Drake", "Jay-Z", "Diddy"], "answer": "Jay-Z"},
+        {"question": "What is Lady Gaga's real name?", "options": ["Stefani Germanotta", "Stephanie Germanotta", "Stefania Germanotta", "Stephania Germanotta"], "answer": "Stefani Germanotta"},
+        {"question": "Who played Jack Sparrow in Pirates of the Caribbean?", "options": ["Orlando Bloom", "Johnny Depp", "Brad Pitt", "Tom Cruise"], "answer": "Johnny Depp"},
+        {"question": "Which Kardashian is the oldest?", "options": ["Kim", "Kourtney", "Khloe", "Kendall"], "answer": "Kourtney"},
+        {"question": "Who is the highest-paid actor in Hollywood?", "options": ["Tom Cruise", "Dwayne Johnson", "Will Smith", "Robert Downey Jr"], "answer": "Dwayne Johnson"},
+        {"question": "What singer is known as the 'Material Girl'?", "options": ["Madonna", "Cher", "Cyndi Lauper", "Janet Jackson"], "answer": "Madonna"},
+        {"question": "Who played the Joker in The Dark Knight?", "options": ["Jared Leto", "Joaquin Phoenix", "Heath Ledger", "Jack Nicholson"], "answer": "Heath Ledger"}
+      ]
+    },
+    {
+      "id": "comics",
+      "name": "Comics",
+      "questions": [
+        {"question": "What is Superman's weakness?", "options": ["Magic", "Kryptonite", "Fire", "Water"], "answer": "Kryptonite"},
+        {"question": "What is Batman's real name?", "options": ["Bruce Wayne", "Dick Grayson", "Tim Drake", "Jason Todd"], "answer": "Bruce Wayne"},
+        {"question": "What city does Spider-Man protect?", "options": ["Gotham", "Metropolis", "New York", "Central City"], "answer": "New York"},
+        {"question": "What is Wonder Woman's home island called?", "options": ["Atlantis", "Themyscira", "Paradise", "Amazon"], "answer": "Themyscira"},
+        {"question": "Who is the Flash's arch-nemesis?", "options": ["Joker", "Lex Luthor", "Reverse Flash", "Zoom"], "answer": "Reverse Flash"},
+        {"question": "What color is the Hulk?", "options": ["Red", "Blue", "Green", "Grey"], "answer": "Green"},
+        {"question": "What is Aquaman's real name?", "options": ["Arthur Curry", "Orin", "Both", "Neither"], "answer": "Both"},
+        {"question": "Who is Batman's butler?", "options": ["Jarvis", "Alfred", "Geoffrey", "Jeeves"], "answer": "Alfred"},
+        {"question": "What planet is Superman from?", "options": ["Krypton", "Mars", "Tamaran", "Thanagar"], "answer": "Krypton"},
+        {"question": "What is the name of Thor's father?", "options": ["Odin", "Loki", "Heimdall", "Balder"], "answer": "Odin"}
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health & Fitness",
+      "questions": [
+        {"question": "How many hours of sleep should adults get?", "options": ["5-6 hours", "6-7 hours", "7-9 hours", "9-10 hours"], "answer": "7-9 hours"},
+        {"question": "What vitamin do you get from the sun?", "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin E"], "answer": "Vitamin D"},
+        {"question": "What is the normal human body temperature in Celsius?", "options": ["35°C", "36°C", "37°C", "38°C"], "answer": "37°C"},
+        {"question": "How many calories are in one gram of fat?", "options": ["4", "7", "9", "11"], "answer": "9"},
+        {"question": "What is the recommended daily water intake?", "options": ["1 liter", "2 liters", "3 liters", "4 liters"], "answer": "2 liters"},
+        {"question": "Which organ filters blood in the human body?", "options": ["Liver", "Kidney", "Heart", "Lungs"], "answer": "Kidney"},
+        {"question": "What is the main source of energy for the body?", "options": ["Protein", "Fat", "Carbohydrates", "Vitamins"], "answer": "Carbohydrates"},
+        {"question": "What is the largest organ in the human body?", "options": ["Liver", "Brain", "Skin", "Heart"], "answer": "Skin"},
+        {"question": "How many muscles are in the human body?", "options": ["206", "360", "500", "640"], "answer": "640"},
+        {"question": "What is the resting heart rate for adults?", "options": ["40-60 bpm", "60-100 bpm", "100-120 bpm", "120-140 bpm"], "answer": "60-100 bpm"}
+      ]
+    },
+    {
+      "id": "internet",
+      "name": "Internet & Social Media",
+      "questions": [
+        {"question": "What year was Facebook founded?", "options": ["2002", "2004", "2006", "2008"], "answer": "2004"},
+        {"question": "What is the character limit for a Twitter/X post?", "options": ["140", "240", "280", "320"], "answer": "280"},
+        {"question": "Who founded YouTube?", "options": ["Steve Chen", "Jawed Karim", "Chad Hurley", "All of them"], "answer": "All of them"},
+        {"question": "What does URL stand for?", "options": ["Universal Resource Locator", "Uniform Resource Locator", "United Resource Locator", "Universal Retrieval Locator"], "answer": "Uniform Resource Locator"},
+        {"question": "What is the most visited website in the world?", "options": ["Facebook", "Google", "YouTube", "Amazon"], "answer": "Google"},
+        {"question": "What year was Instagram launched?", "options": ["2008", "2009", "2010", "2011"], "answer": "2010"},
+        {"question": "What does DM stand for on social media?", "options": ["Direct Mail", "Direct Message", "Digital Message", "Digital Mail"], "answer": "Direct Message"},
+        {"question": "Which platform is known for short-form videos?", "options": ["Instagram", "Snapchat", "TikTok", "Vine"], "answer": "TikTok"},
+        {"question": "What is Reddit divided into?", "options": ["Groups", "Subreddits", "Forums", "Channels"], "answer": "Subreddits"},
+        {"question": "What does WWW stand for?", "options": ["World Wide Web", "World Web Wide", "Wide World Web", "Web World Wide"], "answer": "World Wide Web"}
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "Weather & Climate",
+      "questions": [
+        {"question": "What is the hottest layer of Earth's atmosphere?", "options": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"], "answer": "Thermosphere"},
+        {"question": "What causes tides in the ocean?", "options": ["Wind", "Earth's rotation", "Moon's gravity", "Sun's heat"], "answer": "Moon's gravity"},
+        {"question": "What is the center of a hurricane called?", "options": ["Vortex", "Eye", "Core", "Center"], "answer": "Eye"},
+        {"question": "At what temperature does water freeze in Fahrenheit?", "options": ["0°F", "32°F", "50°F", "100°F"], "answer": "32°F"},
+        {"question": "What type of cloud produces thunderstorms?", "options": ["Cirrus", "Stratus", "Cumulus", "Cumulonimbus"], "answer": "Cumulonimbus"},
+        {"question": "What is fog?", "options": ["Low clouds", "Steam", "Mist", "Smoke"], "answer": "Low clouds"},
+        {"question": "What scale measures tornado intensity?", "options": ["Richter", "Saffir-Simpson", "Fujita", "Beaufort"], "answer": "Fujita"},
+        {"question": "What is the term for rain that freezes as it falls?", "options": ["Hail", "Sleet", "Snow", "Frost"], "answer": "Sleet"},
+        {"question": "What causes lightning?", "options": ["Heat", "Electrical discharge", "Pressure", "Magnetism"], "answer": "Electrical discharge"},
+        {"question": "What is the driest desert in the world?", "options": ["Sahara", "Gobi", "Atacama", "Mojave"], "answer": "Atacama"}
+      ]
+    }
+  ]
+}

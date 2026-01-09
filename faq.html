@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Frequently Asked Questions about Quiz Mestar - Get answers about gameplay, ads, privacy, leaderboards, and troubleshooting.">
+  <meta name="keywords" content="FAQ, help, support, quiz game help, how to play, troubleshooting">
+  <title>Frequently Asked Questions (FAQ) | Quiz Mestar</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .faq-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 24px;
+      background: var(--bg-card);
+      min-height: 100vh;
+    }
+    .faq-header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 2px solid rgba(0, 217, 255, 0.2);
+    }
+    .faq-title {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary) 0%, #00F5FF 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+    }
+    .faq-subtitle {
+      color: var(--text-secondary);
+      font-size: 1.125rem;
+    }
+    .faq-category {
+      margin-bottom: 48px;
+    }
+    .category-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid rgba(0, 217, 255, 0.2);
+    }
+    .faq-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+      transition: var(--transition);
+    }
+    .faq-item:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--primary);
+    }
+    .faq-question {
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .faq-question::before {
+      content: "Q:";
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+    .faq-answer {
+      color: var(--text-secondary);
+      line-height: 1.8;
+      padding-left: 32px;
+    }
+    .faq-answer p {
+      margin-bottom: 12px;
+    }
+    .faq-answer ul {
+      margin: 12px 0;
+      padding-left: 20px;
+    }
+    .faq-answer li {
+      margin-bottom: 8px;
+    }
+    .faq-answer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .faq-answer a:hover {
+      text-decoration: underline;
+    }
+    .highlight-box {
+      background: rgba(0, 217, 255, 0.1);
+      border-left: 4px solid var(--primary);
+      padding: 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    .back-home-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: var(--bg-dark);
+      padding: 12px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: var(--transition);
+      margin-top: 32px;
+    }
+    .back-home-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(0, 217, 255, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <div class="faq-container">
+    <div class="faq-header">
+      <h1 class="faq-title">Frequently Asked Questions</h1>
+      <p class="faq-subtitle">Get quick answers to common questions about Quiz Mestar</p>
+    </div>
+
+    <div class="faq-category">
+      <h2 class="category-title">Getting Started</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">How do I play Quiz Mestar?</div>
+        <div class="faq-answer">
+          <p>Playing Quiz Mestar is simple:</p>
+          <ul>
+            <li>Click "Play Now" on the home screen</li>
+            <li>Select a category from 30 available topics</li>
+            <li>Answer multiple-choice questions before time runs out</li>
+            <li>Earn points for correct answers and build streaks</li>
+            <li>Compete for high scores on your local leaderboard</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Do I need to create an account?</div>
+        <div class="faq-answer">
+          <p>No! Quiz Mestar doesn't require any account creation, registration, or login. Simply visit the website and start playing immediately. Your scores are saved locally on your device.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Is Quiz Mestar really free?</div>
+        <div class="faq-answer">
+          <p>Yes, Quiz Mestar is completely free to play. We support the game through advertisements (banner ads, interstitial ads, and rewarded video ads). There are no hidden fees, in-app purchases, or premium subscriptions.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">What devices can I use?</div>
+        <div class="faq-answer">
+          <p>Quiz Mestar works on:</p>
+          <ul>
+            <li><strong>Desktop Browsers:</strong> Chrome, Firefox, Safari, Edge</li>
+            <li><strong>Mobile Devices:</strong> iOS (Safari), Android (Chrome, Samsung Internet)</li>
+            <li><strong>Tablets:</strong> iPad, Android tablets</li>
+            <li><strong>Facebook Instant Games:</strong> Play directly on Facebook</li>
+          </ul>
+          <p>The game is fully responsive and optimized for all screen sizes.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2 class="category-title">Gameplay & Scoring</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">How does the scoring system work?</div>
+        <div class="faq-answer">
+          <p>Your score is calculated from three components:</p>
+          <ul>
+            <li><strong>Base Points:</strong> 10 points for each correct answer</li>
+            <li><strong>Time Bonus:</strong> Extra points for answering quickly</li>
+            <li><strong>Streak Bonus:</strong> Multiplier for consecutive correct answers (2nd correct = +5 points, 3rd = +10, etc.)</li>
+          </ul>
+          <p>Answer quickly and maintain your streak to maximize your score!</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How much time do I have per question?</div>
+        <div class="faq-answer">
+          <p>You have 15 seconds to answer each question. The timer turns red when you have 5 seconds remaining. If time runs out, the game ends.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">What happens if I answer incorrectly?</div>
+        <div class="faq-answer">
+          <p>A wrong answer ends the game immediately. Your streak is reset to zero, and you'll see your final score along with the option to use the "Continue" feature (if available) or start a new game.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">What is the Continue feature?</div>
+        <div class="faq-answer">
+          <p>The Continue feature gives you a second chance when you answer incorrectly or run out of time:</p>
+          <ul>
+            <li>Watch a rewarded video advertisement</li>
+            <li>Resume from where you left off</li>
+            <li>Get 5 bonus seconds on your timer</li>
+            <li>Keep your current score and progress</li>
+          </ul>
+          <div class="highlight-box">
+            <strong>Important:</strong> You can only use Continue once per game session. If you skip or close the ad, you won't receive the continue reward.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How does the leaderboard work?</div>
+        <div class="faq-answer">
+          <p>The leaderboard displays your top 10 scores stored locally on your device. It's personal to you and not shared with other players. Your scores remain saved in your browser until you clear your browsing data.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How many categories and questions are there?</div>
+        <div class="faq-answer">
+          <p>Quiz Mestar features:</p>
+          <ul>
+            <li><strong>30 diverse categories</strong> covering topics like General Knowledge, Science, History, Sports, Movies, Technology, and more</li>
+            <li><strong>10 questions per category</strong> (300 total questions)</li>
+            <li>Questions are randomly shuffled each time you play</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2 class="category-title">Advertisements</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">Why do I see advertisements?</div>
+        <div class="faq-answer">
+          <p>Quiz Mestar is completely free to play and supported by advertising revenue. Ads allow us to offer the game at no cost while covering development, hosting, and maintenance expenses. We display ads from Google AdSense and Facebook Audience Network.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">What types of ads will I see?</div>
+        <div class="faq-answer">
+          <p>You'll encounter three types of advertisements:</p>
+          <ul>
+            <li><strong>Banner Ads:</strong> Small ads displayed at the bottom of the game screen during play</li>
+            <li><strong>Interstitial Ads:</strong> Full-screen ads shown after game over, before returning to the category selection</li>
+            <li><strong>Rewarded Video Ads:</strong> Video ads you can choose to watch to use the Continue feature</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Can I play without ads?</div>
+        <div class="faq-answer">
+          <p>Currently, Quiz Mestar is ad-supported only. Using ad-blocking software may:</p>
+          <ul>
+            <li>Prevent the Continue feature from working</li>
+            <li>Cause display issues with game elements</li>
+            <li>Limit our ability to maintain and improve the game</li>
+          </ul>
+          <p>We appreciate your support by allowing ads, which keeps Quiz Mestar free for everyone.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Are the ads safe?</div>
+        <div class="faq-answer">
+          <p>Yes. We use reputable advertising networks (Google AdSense and Facebook Audience Network) that have strict policies against malicious content. However, we don't control individual ad content. If you encounter an inappropriate or suspicious ad, please report it to us at <a href="mailto:support@quizmestar.com">support@quizmestar.com</a>.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Can I customize which ads I see?</div>
+        <div class="faq-answer">
+          <p>Ad personalization is controlled by the advertising networks, not by Quiz Mestar. You can manage your ad preferences through:</p>
+          <ul>
+            <li><strong>Google:</strong> <a href="https://www.google.com/settings/ads" target="_blank">Google Ad Settings</a></li>
+            <li><strong>Facebook:</strong> <a href="https://www.facebook.com/ads/preferences" target="_blank">Facebook Ad Preferences</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2 class="category-title">Privacy & Data</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">What data does Quiz Mestar collect?</div>
+        <div class="faq-answer">
+          <p>Quiz Mestar collects minimal data:</p>
+          <ul>
+            <li>Device type and browser information (automatic)</li>
+            <li>Game scores and session data (stored locally)</li>
+            <li>Anonymous usage analytics to improve the game</li>
+            <li>Advertising data collected by our ad partners</li>
+          </ul>
+          <p>We do NOT collect personal information like names, emails, or phone numbers. For complete details, see our <a href="privacy.html">Privacy Policy</a>.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Where is my score data stored?</div>
+        <div class="faq-answer">
+          <p>Your scores are stored locally in your browser's LocalStorage on your device. This means:</p>
+          <ul>
+            <li>Your data never leaves your device</li>
+            <li>We can't access your personal scores</li>
+            <li>Clearing browser data will delete your scores</li>
+            <li>Scores don't sync across different devices or browsers</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Does Quiz Mestar use cookies?</div>
+        <div class="faq-answer">
+          <p>Yes, we use minimal cookies for:</p>
+          <ul>
+            <li>Essential game functionality</li>
+            <li>Remembering your preferences</li>
+            <li>Analytics and performance monitoring</li>
+            <li>Advertising (via our ad partners)</li>
+          </ul>
+          <p>You can control cookies through your browser settings, though disabling them may affect game functionality.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Is Quiz Mestar safe for children?</div>
+        <div class="faq-answer">
+          <p>Quiz Mestar is designed for users aged 13 and older. While our quiz content is family-friendly, we display advertisements which may not always be suitable for young children. Parents should:</p>
+          <ul>
+            <li>Supervise children under 13</li>
+            <li>Review our <a href="privacy.html">Privacy Policy</a> regarding children's data</li>
+            <li>Understand that we comply with COPPA (Children's Online Privacy Protection Act)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">How can I delete my data?</div>
+        <div class="faq-answer">
+          <p>To delete your locally stored data:</p>
+          <ol>
+            <li>Clear your browser's cache and cookies</li>
+            <li>In Chrome: Settings → Privacy → Clear browsing data</li>
+            <li>In Firefox: Settings → Privacy → Clear Data</li>
+            <li>In Safari: Settings → Clear History and Website Data</li>
+          </ol>
+          <p>This will remove all scores and preferences. For questions about data collected by our advertising partners, refer to our <a href="privacy.html">Privacy Policy</a>.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2 class="category-title">Troubleshooting</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">The game isn't loading. What should I do?</div>
+        <div class="faq-answer">
+          <p>Try these troubleshooting steps:</p>
+          <ol>
+            <li>Refresh your browser (Ctrl+R or Cmd+R)</li>
+            <li>Clear your browser cache and cookies</li>
+            <li>Try a different browser</li>
+            <li>Disable browser extensions temporarily</li>
+            <li>Check your internet connection</li>
+            <li>Update your browser to the latest version</li>
+          </ol>
+          <p>If problems persist, contact us at <a href="mailto:support@quizmestar.com">support@quizmestar.com</a>.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">My scores disappeared. Can I recover them?</div>
+        <div class="faq-answer">
+          <p>Unfortunately, if your browser data was cleared, scores cannot be recovered as they are stored locally on your device. To prevent future loss:</p>
+          <ul>
+            <li>Don't clear browser data unless necessary</li>
+            <li>Take screenshots of your high scores</li>
+            <li>Be aware that scores don't sync across devices</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Sound isn't working. How do I fix it?</div>
+        <div class="faq-answer">
+          <p>Check the following:</p>
+          <ul>
+            <li>Ensure your device volume is turned up</li>
+            <li>Check that the browser isn't muted (look for a mute icon on the browser tab)</li>
+            <li>Some browsers require user interaction before playing sound</li>
+            <li>Try clicking or tapping on the game screen first</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">The timer seems too fast/slow. Is this normal?</div>
+        <div class="faq-answer">
+          <p>The timer should count down from 15 seconds at a steady pace. If it appears incorrect:</p>
+          <ul>
+            <li>Your device may be running slowly due to resource constraints</li>
+            <li>Close other browser tabs or applications</li>
+            <li>Restart your browser</li>
+            <li>Try using a different device</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">I found a bug or error. How do I report it?</div>
+        <div class="faq-answer">
+          <p>We appreciate bug reports! Please email <a href="mailto:support@quizmestar.com">support@quizmestar.com</a> with:</p>
+          <ul>
+            <li>Description of the issue</li>
+            <li>Your device type and browser version</li>
+            <li>Steps to reproduce the problem</li>
+            <li>Screenshots if possible</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">The Continue feature isn't working. Why?</div>
+        <div class="faq-answer">
+          <p>The Continue feature requires watching a complete rewarded video ad. Common issues:</p>
+          <ul>
+            <li>Ad blockers may prevent rewarded ads from loading</li>
+            <li>You may have already used Continue once this session</li>
+            <li>The ad didn't fully complete (don't skip or close early)</li>
+            <li>No ads available in your region at this time</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2 class="category-title">General Questions</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">Where is Quiz Mestar based?</div>
+        <div class="faq-answer">
+          <p>Quiz Mestar is operated from Nairobi, Kenya. We serve users globally and comply with international data protection regulations including GDPR for European users and COPPA for children's privacy.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Are quiz answers always correct?</div>
+        <div class="faq-answer">
+          <p>We strive for accuracy, but quiz content is curated from publicly available sources and may occasionally contain errors or become outdated. If you believe an answer is incorrect, please contact us at <a href="mailto:support@quizmestar.com">support@quizmestar.com</a> with details.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Will you add more categories and questions?</div>
+        <div class="faq-answer">
+          <p>Yes! We regularly update Quiz Mestar with new categories, questions, and features. Follow us for updates and feel free to suggest new categories via our <a href="contact.html">contact page</a>.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Can I suggest new features or improvements?</div>
+        <div class="faq-answer">
+          <p>Absolutely! We welcome user feedback. Send your suggestions to <a href="mailto:support@quizmestar.com">support@quizmestar.com</a>. While we can't implement every suggestion, we carefully consider all feedback when planning updates.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">Do you have a mobile app?</div>
+        <div class="faq-answer">
+          <p>Currently, Quiz Mestar is a web-based game accessible through any mobile browser. We don't have a native iOS or Android app, but the game is fully optimized for mobile play. You can also play via Facebook Instant Games on the Facebook app.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-category">
+      <h2 class="category-title">Still Have Questions?</h2>
+
+      <div class="faq-item">
+        <div class="faq-answer">
+          <p>If you didn't find the answer you were looking for, we're here to help!</p>
+          <ul>
+            <li><strong>Contact Support:</strong> <a href="mailto:support@quizmestar.com">support@quizmestar.com</a></li>
+            <li><strong>Privacy Questions:</strong> <a href="mailto:privacy@quizmestar.com">privacy@quizmestar.com</a></li>
+            <li><strong>Legal Inquiries:</strong> <a href="mailto:legal@quizmestar.com">legal@quizmestar.com</a></li>
+          </ul>
+          <p>Or visit our <a href="contact.html">Contact Page</a> for more information.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; padding: 40px 0;">
+      <a href="index.html" class="back-home-btn">← Back to Game</a>
+    </div>
+  </div>
+</body>
+</html>

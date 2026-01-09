@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Quiz Mestar - Test your knowledge with 30+ categories! Compete for the highest score in this addictive quiz game."
+    />
+    <meta
+      name="keywords"
+      content="quiz, trivia, game, knowledge, education, test"
+    />
+    <meta name="author" content="Quiz Mestar" />
+    <title>Quiz Mestar - Ultimate Quiz Game | Test Your Knowledge</title>
+    <link rel="icon" type="image/png" href="assets/icon(1).png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Home Screen -->
+      <section id="home-screen" class="screen active">
+        <div class="home-hero">
+          <img src="assets/icon(1).png" alt="Quiz Mestar" class="hero-logo" />
+          <h1 class="hero-title">Quiz Mestar</h1>
+          <p class="hero-subtitle">
+            Test your knowledge. Beat the timer. Climb the leaderboard.
+          </p>
+          <button id="startBtn" class="primary-btn pulse">
+            <span>Play Now</span>
+          </button>
+        </div>
+
+        <div class="home-sections">
+          <div class="home-section">
+            <h3 class="section-title">Top Categories</h3>
+            <div class="category-preview" id="category-preview"></div>
+          </div>
+
+          <div class="home-section">
+            <h3 class="section-title">Leaderboard</h3>
+            <ol class="leaderboard-preview" id="leaderboard-preview">
+              <li>Play to set a score!</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Screen -->
+      <section id="category-screen" class="screen">
+        <div class="screen-header">
+          <h2>Choose Your Category</h2>
+          <p class="subtitle">Select from 30 exciting categories</p>
+        </div>
+
+        <div class="categories" id="category-list"></div>
+
+        <button class="back-btn" id="backToHomeBtn">
+          <span>← Back to Home</span>
+        </button>
+      </section>
+
+      <!-- Quiz Screen -->
+      <section id="quiz-screen" class="screen">
+        <div class="quiz-header">
+          <div class="top-bar">
+            <div class="category-badge" id="categoryName">Category</div>
+            <div class="timer-container">
+              <div class="timer-icon">⏱</div>
+              <span id="timer" class="timer">10s</span>
+            </div>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <div class="score-streak-bar">
+            <div class="score-display">
+              <span class="label">Score</span>
+              <span id="score" class="value">0</span>
+            </div>
+            <div class="streak-display" id="streak-display">
+              <span class="label">Streak</span>
+              <span id="streak" class="value">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz-content">
+          <h2 id="question" class="question-text">Question will appear here</h2>
+          <div class="options" id="options"></div>
+        </div>
+
+        <!-- Banner Ad Container -->
+        <div id="banner-ad-container" class="banner-ad"></div>
+      </section>
+
+      <!-- Game Over Screen -->
+      <section id="gameover-screen" class="screen">
+        <div class="gameover-content">
+          <div class="gameover-icon">🎮</div>
+          <h2 class="gameover-title">Game Over</h2>
+          <div class="final-score-container">
+            <p class="final-score-label">Your Score</p>
+            <p id="finalScore" class="final-score-value">0</p>
+          </div>
+
+          <button class="primary-btn" id="continueBtn">
+            <span>Continue (Watch Ad) 🎬</span>
+          </button>
+
+          <div class="leaderboard-section">
+            <h3 class="section-title">🏆 Top 10 Scores</h3>
+            <ol id="leaderboardList" class="leaderboard-list"></ol>
+          </div>
+
+          <div class="gameover-actions">
+            <button class="primary-btn" id="playAgainBtn">
+              <span>Play Again</span>
+            </button>
+            <button class="secondary-btn" id="backToHomeBtn2">
+              <span>Back to Home</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fullscreen Ad Container (Interstitial & Rewarded) -->
+      <div id="fullscreen-ad-container" class="fullscreen-ad"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="game-footer">
+      <div class="footer-content">
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="faq.html">FAQ</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-copyright">
+          <p>&copy; 2025 Quiz Mestar. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://connect.facebook.net/en_US/fbinstant.6.3.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
